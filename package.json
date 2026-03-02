@@ -1,0 +1,50 @@
+{
+  "name": "ted-parser",
+  "version": "1.0.0",
+  "description": "Parse TED talk details, subtitles, and translations from TED.com URLs",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ted",
+    "ted-talks",
+    "parser",
+    "subtitles",
+    "translation"
+  ],
+  "author": "liuyaanng",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liuyaanng/ted-parser.git"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "graphql": "^16.9.0",
+    "graphql-request": "^7.1.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
